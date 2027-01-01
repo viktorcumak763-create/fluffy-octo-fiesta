@@ -10,7 +10,7 @@ export default async function handler(req, res) {
   const kpId = req.query.kp;
   const fallbackQuery = req.query.q;
 
-  const KP_API_KEY = process.env.KP_API_KEY || "ВСТАВЬТЕ_СЮДА_ВАШ_КЛЮЧ_КИНОПОИСКА";
+  const KP_API_KEY = process.env.KP_API_KEY || "9663b9ba-9593-4297-be3f-6bdb24ddebb0";
 
   if (!kpId && !fallbackQuery) {
     return res.status(400).json({ status: "error", message: "No kp or q parameter" });
